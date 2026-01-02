@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cqo-py"
+version = "1.0.0"
+description = "Color-Based Quantum Ontology (CQO) Core Logic Library"
+authors = [
+    {name = "Siddhu Chelluru", email = "founder@cryptopix.in"},
+    {name = "Support", email = "support@cryptopix.in"}
+]
+readme = "README.md"
+requires-python = ">=3.7"
+keywords = ["quantum", "simulation", "ontology", "cryptography"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/cryptopix/cqo-core"
+
+[tool.setuptools.packages.find]
+include = ["cqo*"]
